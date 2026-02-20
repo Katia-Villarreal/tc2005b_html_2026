@@ -4,15 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TC2005B Web</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Enter with your Username and Password</h1>
-    <form action="home.html" method="get">
-        <label for="username">Username:</label>
-        <input type="text" id="username" name="username"><br><br>
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password"><br><br>
-
-        <input type="submit" value="Submit">
+<div class="container">
+    <div class="caja-login">
+        <h2 class="text-center">Enter with your Username and Password</h2>
+        
+        <form action="home.html" method="GET">
+            <div class="mb-3">
+                <label>Username:</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label>Password:</label>
+                <input type="password" class="form-control">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Submit</button>
+        </form>
+        
+    </div>
+</div>
 </body>
 </html>
